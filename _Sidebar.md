@@ -1,0 +1,4 @@
+* Stellarity
+  * Structures
+  * Biomes
+  * Items
